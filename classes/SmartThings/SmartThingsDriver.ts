@@ -46,7 +46,7 @@ class SmartThingsDriver extends Homey.Driver {
     });
   }
 
-  onRepair(session: PairSession, device: Device) {
+  async onRepair(session: PairSession, device: Device) {
     session.setHandler("personal_token", async (token: string) => {
       // Refresh token
       const valid = await this.validateSTToken(token);
