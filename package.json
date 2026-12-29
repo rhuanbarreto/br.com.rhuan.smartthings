@@ -7,16 +7,16 @@
     "lint": "eslint --ext .js,.ts --ignore-path .gitignore ."
   },
   "devDependencies": {
-    "@tsconfig/node12": "12.1.0",
+    "@tsconfig/node12": "12.1.9",
     "@types/homey": "npm:homey-apps-sdk-v3-types@0.3.12",
-    "@types/node": "18.16.19",
+    "@types/node": "18.19.130",
     "eslint": "7.32.0",
-    "eslint-config-athom": "3.1.1",
+    "eslint-config-athom": "3.1.5",
     "typescript": "4.9.5"
   },
   "dependencies": {
     "@smartthings/core-sdk": "5.3.0",
-    "@smartthings/smartapp": "2.6.2",
-    "axios": "0.27.2"
+    "@smartthings/smartapp": "4.3.8",
+    "axios": "0.36.0"
   }
 }
